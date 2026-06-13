@@ -1,0 +1,8 @@
+Ruta /:
+Al abrirla en el navegador, el servidor responde con "Servidor activo".
+
+Ruta /saludo:
+El servidor responde con "Hola comunidad".
+
+Ruta /mensaje/juan:
+El servidor responde con "Hola juan" usando el parámetro nombre de la ruta.

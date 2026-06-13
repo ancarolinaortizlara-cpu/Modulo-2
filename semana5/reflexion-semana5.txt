@@ -1,0 +1,5 @@
+Las APIs pueden ayudar a que las comunidades compartan información de forma ordenada al definir rutas claras y formatos de datos estándar. De esta manera, cualquier vecino o grupo puede enviar reportes sobre problemas o alertas sin depender de mensajes sueltos.
+
+Un endpoint como POST /reporte permite recibir notificaciones estructuradas que luego pueden procesarse automáticamente. Esto facilita mantener un registro centralizado de incidentes y distribuir la información a quienes toman decisiones.
+
+Además, las APIs permiten separar la interfaz de usuario del servidor, de modo que varias aplicaciones o dispositivos puedan usar el mismo servicio. Así se evita la duplicación y se mejora la consistencia de la comunicación comunitaria.
